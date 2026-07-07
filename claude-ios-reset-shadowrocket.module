@@ -1,0 +1,10 @@
+#!name=Claude iOS 重置登录态
+#!desc=临时让 Claude iOS 账号/API 接口返回 session_expired，用于清理本机残留登录态。回到登录页后请立即关闭本模块。
+#!author=ennann
+
+[Script]
+Claude_iOS_Reset_Account = type=http-request,pattern=^https:\/\/claude\.ai\/api\/account(?:[\/\?#]|$),script-path=https://raw.githubusercontent.com/ennann/SurgeToolkit/main/Scripts/claude-ios-reset-shadowrocket.js,timeout=5,requires-body=0
+Claude_iOS_Reset_API = type=http-request,pattern=^https:\/\/a-api\.anthropic\.com\/,script-path=https://raw.githubusercontent.com/ennann/SurgeToolkit/main/Scripts/claude-ios-reset-shadowrocket.js,timeout=5,requires-body=0
+
+[MITM]
+hostname = %APPEND% claude.ai, *.claude.ai, anthropic.com, *.anthropic.com
