@@ -3,7 +3,7 @@
 #!author=ennann
 
 [Script]
-Claude_iOS_Reset_Account = type=http-request,pattern=^https:\/\/claude\.ai\/api\/account(?:[\/\?#]|$),script-path=https://raw.githubusercontent.com/ennann/SurgeToolkit/main/Scripts/claude-ios-reset-shadowrocket.js,timeout=5,requires-body=0
+Claude_iOS_Reset_Account = type=http-request,pattern=^https:\/\/claude\.ai\/api\/account(?:[\/\?#]|$),script-path=https://raw.githubusercontent.com/toxwen/Scripts/refs/heads/main/claude-ios-reset-shadowrocket.js,timeout=5,requires-body=0
 Claude_iOS_Reset_API = type=http-request,pattern=^https:\/\/a-api\.anthropic\.com\/,script-path=https://raw.githubusercontent.com/ennann/SurgeToolkit/main/Scripts/claude-ios-reset-shadowrocket.js,timeout=5,requires-body=0
 
 [MITM]
